@@ -2,7 +2,7 @@
 
 - source: https://www.youtube.com/watch?v=pjIWt5y4O9s
 - channel: hà vy, uploaded 20250302, 627377 views
-- 1280x720, 2673.3s, video: `G:\Vlog-job\reference\youtube\pjIWt5y4O9s\video.mp4`
+- 1280x720, 2673.3s, video: `G:\qhstudio\clients\Vlog-job\reference\youtube\pjIWt5y4O9s\video.mp4`
 - 468 shots (11/min), shot length p25/median/p75 1.92/2.75/5.46s, longest 106.9s
 - transcript: YouTube captions (video.vi-orig.json3)
 

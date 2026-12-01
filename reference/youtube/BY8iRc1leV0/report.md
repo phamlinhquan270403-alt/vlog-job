@@ -2,7 +2,7 @@
 
 - source: https://www.youtube.com/watch?v=BY8iRc1leV0
 - channel: Isa Sung, uploaded 20250204, 257308 views
-- 1280x720, 1048.2s, video: `G:\Vlog-job\reference\youtube\BY8iRc1leV0\video.mp4`
+- 1280x720, 1048.2s, video: `G:\qhstudio\clients\Vlog-job\reference\youtube\BY8iRc1leV0\video.mp4`
 - 306 shots (18/min), shot length p25/median/p75 1.67/2.34/3.92s, longest 25.9s
 - transcript: YouTube captions (video.en-orig.json3)
 

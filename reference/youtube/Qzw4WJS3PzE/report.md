@@ -2,7 +2,7 @@
 
 - source: https://www.youtube.com/watch?v=Qzw4WJS3PzE
 - channel: Kenzie Elizabeth, uploaded 20210528, 22160 views
-- 1280x720, 590.3s, video: `G:\Vlog-job\reference\youtube\Qzw4WJS3PzE\video.mp4`
+- 1280x720, 590.3s, video: `G:\qhstudio\clients\Vlog-job\reference\youtube\Qzw4WJS3PzE\video.mp4`
 - 84 shots (9/min), shot length p25/median/p75 2.16/4.02/9.96s, longest 50.6s
 - transcript: YouTube captions (video.en-orig.json3)
 

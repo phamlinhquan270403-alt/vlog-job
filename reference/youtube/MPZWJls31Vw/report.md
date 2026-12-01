@@ -2,7 +2,7 @@
 
 - source: https://www.youtube.com/watch?v=MPZWJls31Vw
 - channel: Laurin Hwang, uploaded 20220119, 4672 views
-- 1280x720, 536.8s, video: `G:\Vlog-job\reference\youtube\MPZWJls31Vw\video.mp4`
+- 1280x720, 536.8s, video: `G:\qhstudio\clients\Vlog-job\reference\youtube\MPZWJls31Vw\video.mp4`
 - 118 shots (13/min), shot length p25/median/p75 1.48/2.35/3.80s, longest 103.9s
 - transcript: YouTube captions (video.en-orig.json3)
 

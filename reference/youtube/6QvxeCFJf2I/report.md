@@ -2,7 +2,7 @@
 
 - source: https://www.youtube.com/watch?v=6QvxeCFJf2I
 - channel: Elena Taber, uploaded 20250829, 447527 views
-- 1280x720, 1186.2s, video: `G:\Vlog-job\reference\youtube\6QvxeCFJf2I\video.mp4`
+- 1280x720, 1186.2s, video: `G:\qhstudio\clients\Vlog-job\reference\youtube\6QvxeCFJf2I\video.mp4`
 - 529 shots (27/min), shot length p25/median/p75 0.98/1.45/2.32s, longest 46.4s
 - transcript: YouTube captions (video.en-orig.json3)
 
